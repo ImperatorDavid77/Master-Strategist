@@ -1,0 +1,12 @@
+---
+title: "{{title}}"
+type: course
+status: active
+tags:
+  - university
+created: "{{date:YYYY-MM-DD}}"
+---
+
+# Overview
+
+## Learning objectives

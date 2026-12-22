@@ -1,0 +1,29 @@
+---
+title: "{{title}}"
+type: literature
+status: reviewed
+created: "{{date:YYYY-MM-DD}}"
+tags:
+  - research
+---
+
+# Bibliographic information
+
+- Author:
+- Year:
+- Publisher / Journal:
+- DOI / URL:
+
+# Research question
+
+# Methodology
+
+# Key findings
+
+# Critical evaluation
+
+# Relevant quotations
+
+# Practical implications
+
+# Related concepts
