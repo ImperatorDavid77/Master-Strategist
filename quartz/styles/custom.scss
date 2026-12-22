@@ -1,3 +1,112 @@
-@use "./variables.scss" as *;
 
-// put your custom CSS here!
+/* ==========================================
+   MASTER STRATEGIST — CUSTOM DESIGN
+   Executive Academic Edition
+   ========================================== */
+
+/* 1. Global typography */
+
+body {
+  font-family: "Inter", sans-serif;
+  letter-spacing: -0.015em;
+  line-height: 1.75;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Manrope", sans-serif;
+  letter-spacing: -0.035em;
+  font-weight: 700;
+}
+
+code, pre {
+  font-family: "IBM Plex Mono", monospace;
+}
+
+/* 2. Reading experience */
+
+article {
+  line-height: 1.8;
+}
+
+article p {
+  margin-bottom: 1.25rem;
+}
+
+article h2 {
+  margin-top: 2.8rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--lightgray);
+}
+
+article h3 {
+  margin-top: 2rem;
+}
+
+/* 3. Main page structure */
+
+.center article {
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* 4. Sidebar styling */
+
+.left, .right {
+  font-size: 0.92rem;
+}
+
+.left .explorer,
+.right .graph {
+  border-radius: 12px;
+}
+
+/* 5. Links */
+
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: color 0.2s ease;
+}
+
+/* 6. Images */
+
+article img {
+  border-radius: 10px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 7. Tables */
+
+article table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+article th {
+  font-family: "Manrope", sans-serif;
+  font-weight: 700;
+}
+
+/* 8. Blockquotes */
+
+article blockquote {
+  border-left: 3px solid var(--secondary);
+  padding-left: 1.2rem;
+  opacity: 0.9;
+}
+
+/* 9. Responsive reading */
+
+@media (max-width: 800px) {
+  .center article {
+    max-width: 100%;
+  }
+
+  article {
+    font-size: 0.96rem;
+  }
+}

@@ -21,15 +21,15 @@ configuration:
       code: Times New Roman
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#15171d"
+        lightgray: "#303440"
+        gray: "#858b98"
+        darkgray: "#c7cbd3"
+        dark: "#f0f1f4"
+        secondary: "#a78bfa"
+        tertiary: "#8b9dc3"
+        highlight: rgba(167, 139, 250, 0.12)
+        textHighlight: "#fde68a88"
       darkMode:
         light: "#161618"
         lightgray: "#393639"
