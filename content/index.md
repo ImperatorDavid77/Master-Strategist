@@ -1,7 +1,9 @@
 ---
 title: Library of Alexandria
 ---
-
+```
+![Master Strategist banner](wlop-banner1.jpg)
+```
 
 ---
 Áldjon az ég, öreg este szakad rám, míg hazaérek,  
