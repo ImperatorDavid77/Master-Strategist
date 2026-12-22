@@ -2,7 +2,7 @@
 title: Library of Alexandria
 ---
 ```
-![Master Strategist banner](wlop-banner1.jpg)
+![Master Strategist banner](assets/wlop-banner1.jpg)
 ```
 
 ---
