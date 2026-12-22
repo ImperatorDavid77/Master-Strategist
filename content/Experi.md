@@ -10,11 +10,9 @@ Sample text
 ## Knowledge Areas
 
 - [[University]]
-	- [[Vpü]]
-- [[Business & Strategy]]
+	- [[Game theory]]
 - [[Projects]]
 - [[Literature]]
-- [[People & Concepts]]
 
 ## Current Focus
 

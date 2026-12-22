@@ -10,7 +10,9 @@ title: Library of Alexandria
 alkonyi lepke lebeg már s pergeti szárnya ezüstjét.
 
 ---
+Biblioteca Corviniana
 
+- [[Game Theory]]
 
 
 See the [documentation](https://quartz.jzhao.xyz) for how to get started.
