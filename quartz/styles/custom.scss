@@ -110,3 +110,22 @@ article blockquote {
     font-size: 0.96rem;
   }
 }
+
+
+/* =========================================
+   MASTER STRATEGIST — BACKGROUND
+   ========================================= */
+
+body {
+  background-image:
+    linear-gradient(
+      rgba(16, 28, 44, 0.94),
+      rgba(16, 28, 44, 0.97)
+    ),
+    url("quartz/static/wp1.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
