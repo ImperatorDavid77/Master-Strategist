@@ -1,13 +1,13 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: Master Strategist
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: imperatordavid77.github.io/master-strategist
+  baseUrl: imperatordavid77.github.io/Master-Strategist
   ignorePatterns:
     - private
     - templates
