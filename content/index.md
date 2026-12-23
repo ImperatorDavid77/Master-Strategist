@@ -13,6 +13,7 @@ Welcome, friend!
 Biblioteca Corviniana
 
 - [[Game theory]]
+- [[Econometrics]]
 
 
 See the [documentation](https://quartz.jzhao.xyz) for how to get started.
