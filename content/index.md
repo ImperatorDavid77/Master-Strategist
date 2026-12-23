@@ -1,7 +1,7 @@
 ---
 title: Library of Alexandria
 ---
-
+Welcome, friend!
 ![Master Strategist banner](assets/wlop-banner1.jpg)
 
 
