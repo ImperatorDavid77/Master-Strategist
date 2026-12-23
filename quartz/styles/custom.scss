@@ -122,7 +122,7 @@ body {
       rgba(16, 28, 44, 0.94),
       rgba(16, 28, 44, 0.97)
     ),
-    url("../static/wp2.jpg");
+    url("../static/wp3.jpg");
 
   background-size: cover;
   background-position: center;
@@ -133,27 +133,36 @@ body {
 
 /* COMPACT FOOTER */
 
-.page-footer footer {
-  font-size: 0.75rem;
+.page-footer,
+.page-footer footer,
+footer.page-footer {
+  font-size: 0.72rem !important;
   opacity: 0.65;
-  margin-top: 1rem;
-  margin-bottom: 1rem;
-
-  p {
-    margin: 0.3rem 0;
-  }
-
-  ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
-    margin: 0.3rem 0;
-    padding: 0;
-  }
-
-  li {
-    margin: 0;
-    font-size: 0.75rem;
-  }
+  margin-top: 0.5rem !important;
+  padding-top: 0.3rem !important;
 }
 
+.page-footer p,
+.page-footer footer p,
+footer.page-footer p {
+  font-size: 0.72rem !important;
+  line-height: 1.2 !important;
+  margin: 0.2rem 0 !important;
+}
+
+.page-footer ul,
+.page-footer footer ul,
+footer.page-footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin: 0.2rem 0 !important;
+  padding: 0 !important;
+}
+
+.page-footer li,
+.page-footer footer li,
+footer.page-footer li {
+  font-size: 0.72rem !important;
+  margin: 0 !important;
+}
